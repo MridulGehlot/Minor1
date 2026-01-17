@@ -1,6 +1,6 @@
 # PowerShell script to update GOOGLE_API_KEY in .env file
 $envFile = Join-Path $PSScriptRoot ".env"
-$newApiKey = "AIzaSyABNifunE0rZiZ5uYxt8frAu0slo934ZgE"
+$newApiKey = "#API_KEY#"
 
 if (Test-Path $envFile) {
     # Read the file
